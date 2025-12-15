@@ -126,6 +126,7 @@ gameOver(){
     textSize(40)
     fill("white")
     text("🥲🥲GAME OVERRRRR🥲🥲",displayWidth/2-400,displayHeight/2-200)
+    this.showRank()
 }
 
 end(){
@@ -144,4 +145,5 @@ addObstacles(){
     obstacle.velocityY=4
     obstacleGroup.add(obstacle)
 }
+
 }
